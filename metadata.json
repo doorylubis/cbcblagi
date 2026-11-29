@@ -1,0 +1,6 @@
+{
+  "name": "FNN Creative Lab — Studio Project Management",
+  "description": "Sistem Manajemen Proyek Editing, Penjadwalan Kru, Deliverable, Revisi, dan Keuangan Studio FNN Creative Lab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
